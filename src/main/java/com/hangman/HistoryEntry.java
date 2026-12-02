@@ -1,3 +1,4 @@
+package com.hangman;
 public class HistoryEntry {
     private final String playerName;
     private final String secretWord;

@@ -1,3 +1,4 @@
+package com.hangman;
 public enum GuessStatus {
     CORRECT,
     INCORRECT,
