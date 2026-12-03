@@ -1,0 +1,96 @@
+
+.button {
+    -fx-font-family: "Nunito";
+    -fx-font-weight: 800;
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-background-radius: 22px;
+    -fx-border-radius: 22px;
+    -fx-border-width: 3px;
+    -fx-padding: 13px 25px;
+    -fx-effect: dropshadow(
+            three-pass-box,
+            rgba(0,0,0,0.30),
+            5, 0, 0, 4
+    );
+}
+
+
+/* NUEVA PARTIDA - VERDE */
+.btn-play {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #55D900,
+            #36B900,
+            #218500
+    );
+    -fx-border-color: #176500;
+}
+
+.btn-play:hover {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #75F52A,
+            #48D20B
+    );
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.btn-play:pressed {
+    -fx-translate-y: 3px;
+    -fx-effect: none;
+}
+
+/* HISTORIAL - AZUL */
+.btn-history {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #27B8F5,
+            #078DDC,
+            #0564AA
+    );
+    -fx-border-color: #064B85;
+}
+
+.btn-history:hover {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #50CCFF,
+            #20ABF5
+    );
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.btn-history:pressed {
+    -fx-translate-y: 3px;
+    -fx-effect: none;
+}
+
+/* INSTRUCCIONES - NARANJA */
+.btn-instructions {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #FFB12B,
+            #F28A00,
+            #D96500
+    );
+    -fx-border-color: #A94700;
+}
+
+.btn-instructions:hover {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #FFC34F,
+            #FFA526
+    );
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.btn-instructions:pressed {
+    -fx-translate-y: 3px;
+    -fx-effect: none;
+}

@@ -1,4 +1,4 @@
-package com.hangman;
+package com.hangman.persistence;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;

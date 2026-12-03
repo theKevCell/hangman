@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hangman.controller.MenuController">
+   <children>
+      <ImageView fitHeight="600.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../image/instrucciones_completo.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="backMenu" layoutX="26.0" layoutY="521.0" mnemonicParsing="false" onAction="#backToMenu" prefHeight="49.0" prefWidth="152.0" stylesheets="@../style/menuStyles.css" text="Regresar">
+         <styleClass>
+            <String fx:value="button" />
+            <String fx:value="btn-play" />
+         </styleClass>
+      </Button>
+   </children>
+</AnchorPane>

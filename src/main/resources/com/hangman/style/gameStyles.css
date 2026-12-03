@@ -1,0 +1,259 @@
+
+/* ==============================
+   TEXTFIELD - NOMBRE DEL JUGADOR
+   ============================== */
+.player-textfield {
+    -fx-font-family: "Nunito";
+    -fx-font-size: 12px;
+    -fx-font-weight: 800;
+
+    /* Color del texto */
+    -fx-text-fill: #351708;
+    -fx-prompt-text-fill: #A58B70;
+
+    /* Fondo crema */
+    -fx-background-color: #FFF0D5;
+    -fx-background-radius: 14px;
+
+    /* Borde marrón */
+    -fx-border-color: #79502E;
+    -fx-border-width: 3px;
+    -fx-border-radius: 14px;
+
+    /* Espaciado interno */
+    -fx-padding: 7px 13px;
+
+    /* Profundidad */
+    -fx-effect: dropshadow(
+            three-pass-box,
+            rgba(55,25,5,0.25),
+            4, 0, 0, 3
+    );
+}
+
+/* Cuando el jugador escribe */
+.player-textfield:focused {
+    -fx-border-color: #D98222;
+    -fx-border-width: 3px;
+    -fx-background-color: #FFF7E8;
+}
+
+/* Cuando está deshabilitado */
+.player-textfield:disabled {
+    -fx-opacity: 0.7;
+}
+/* CASILLAS DE LA PALABRA SECRETA */
+.letter-label {
+    -fx-font-family: "Fredoka";
+    -fx-font-weight: 600;
+    -fx-font-size: 30px;
+
+    -fx-text-fill: #54240F;
+
+    -fx-alignment: center;
+
+    -fx-background-color: #FFE5B5;
+
+    -fx-border-color: #71320F;
+    -fx-border-width: 3px;
+    -fx-border-radius: 13px;
+    -fx-background-radius: 13px;
+
+    -fx-effect: dropshadow(
+            three-pass-box,
+            rgba(0,0,0,0.25),
+            3, 0, 0, 2
+    );
+
+    -fx-min-width: 70px;
+    -fx-pref-width: 70px;
+    -fx-max-width: 70px;
+
+    -fx-min-height: 70px;
+    -fx-pref-height: 70px;
+    -fx-max-height: 70px;
+}
+/* ==============================
+   INSTRUCCIÓN DE JUEGO
+   ============================== */
+.label-instruction {
+    -fx-font-family: "Nunito ExtraBold";
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #57240D;
+
+    -fx-effect: dropshadow(
+        gaussian,
+        #2B1208,
+        1.5,
+        0.9,
+        0,
+        0
+    );
+}
+
+/* ==============================
+   INTENTOS RESTANTES
+   ============================== */
+.label-attempts {
+    -fx-font-family: "Nunito ExtraBold";
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #57240D;
+
+    -fx-background-color: #F6B958;
+    -fx-background-radius: 25px;
+    -fx-alignment: center;
+    -fx-padding: 7px 15px;
+
+    -fx-effect: dropshadow(
+        gaussian,
+        #2B1208,
+        1.5,
+        0.9,
+        0,
+        0
+    );
+}
+
+/* ==============================
+   MENSAJE DE PISTA
+   ============================== */
+.label-hint {
+    -fx-font-family: "Nunito ExtraBold";
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #28520B;
+
+    -fx-background-color: #B8E65B;
+    -fx-background-radius: 25px;
+    -fx-alignment: center;
+    -fx-padding: 7px 15px;
+
+    -fx-effect: dropshadow(
+        gaussian,
+        #23400D,
+        1.5,
+        0.9,
+        0,
+        0
+    );
+}
+
+/* ==============================
+   MENSAJES GENERALES
+   ============================== */
+.label-message {
+    -fx-font-family: "Nunito ExtraBold";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #57240D;
+}
+
+
+/* ==============================
+   ESTILO GENERAL
+   ============================== */
+.game-button {
+    -fx-font-family: "Nunito ExtraBold";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-width: 3px;
+    -fx-padding: 8px 16px;
+
+    /* Sombra y contraste del texto */
+    -fx-effect: dropshadow(
+        gaussian,
+        #252525,
+        1.5,
+        0.9,
+        0,
+        0
+    );
+}
+
+/* ==============================
+   NUEVA PARTIDA - VERDE
+   ============================== */
+.btn-new-game {
+    -fx-background-color: linear-gradient(
+        to bottom,
+        #55D900,
+        #36B900,
+        #218500
+    );
+    -fx-border-color: #176500;
+}
+
+.btn-new-game:hover {
+    -fx-background-color: linear-gradient(
+        to bottom,
+        #75F52A,
+        #48D20B
+    );
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.btn-new-game:pressed {
+    -fx-translate-y: 2px;
+}
+
+/* ==============================
+   VER HISTORIAL - AZUL
+   ============================== */
+.btn-history {
+    -fx-background-color: linear-gradient(
+        to bottom,
+        #27B8F5,
+        #078DDC,
+        #0564AA
+    );
+    -fx-border-color: #064B85;
+}
+
+.btn-history:hover {
+    -fx-background-color: linear-gradient(
+        to bottom,
+        #50CCFF,
+        #20ABF5
+    );
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.btn-history:pressed {
+    -fx-translate-y: 2px;
+}
+
+/* ==============================
+   REGRESAR - NARANJA
+   ============================== */
+.btn-back {
+    -fx-background-color: linear-gradient(
+        to bottom,
+        #FFB12B,
+        #F28A00,
+        #D96500
+    );
+    -fx-border-color: #A94700;
+}
+
+.btn-back:hover {
+    -fx-background-color: linear-gradient(
+        to bottom,
+        #FFC34F,
+        #FFA526
+    );
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.btn-back:pressed {
+    -fx-translate-y: 2px;
+}

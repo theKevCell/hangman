@@ -1,4 +1,5 @@
-package com.hangman;
+package com.hangman.model;
+
 public class HistoryEntry {
     private final String playerName;
     private final String secretWord;

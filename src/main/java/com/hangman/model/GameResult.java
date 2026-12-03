@@ -1,4 +1,4 @@
-package com.hangman;
+package com.hangman.model;
 public enum GameResult {
     IN_PROGRESS("En curso"),
     WON("Victoria"),
