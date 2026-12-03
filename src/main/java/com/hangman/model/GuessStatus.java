@@ -1,4 +1,4 @@
-package com.hangman;
+package com.hangman.model;
 public enum GuessStatus {
     CORRECT,
     INCORRECT,

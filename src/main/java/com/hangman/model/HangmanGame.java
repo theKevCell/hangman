@@ -1,4 +1,7 @@
-package com.hangman;
+package com.hangman.model;
+import com.hangman.persistence.HistoryFileRepository;
+import com.hangman.persistence.WordFileRepository;
+
 import java.io.IOException;
 import java.util.Arrays;
 import java.util.HashSet;
